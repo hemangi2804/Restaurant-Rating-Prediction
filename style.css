@@ -1,0 +1,177 @@
+/* ============================= */
+/* General Text */
+/* ============================= */
+
+body {
+    color: white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: white !important;
+}
+
+/* ============================= */
+/* Input Labels */
+/* ============================= */
+
+.stNumberInput label,
+.stTextInput label,
+.stSelectbox label,
+.stTextArea label,
+.stCheckbox label,
+.stRadio label {
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+/* ============================= */
+/* Number Input */
+/* ============================= */
+
+.stNumberInput input {
+    background-color: rgba(255,255,255,0.95) !important;
+    color: black !important;
+    border-radius: 8px;
+}
+
+/* ============================= */
+/* Selectbox */
+/* ============================= */
+
+.stSelectbox div[data-baseweb="select"] {
+    background-color: rgba(255,255,255,0.95) !important;
+    border-radius: 8px;
+}
+
+/* Selected text */
+
+.stSelectbox div[data-baseweb="select"] > div {
+    color: black !important;
+}
+
+/* Dropdown arrow */
+
+.stSelectbox svg {
+    fill: black !important;
+}
+
+/* Dropdown popup */
+
+div[role="listbox"] {
+    background-color: white !important;
+    border-radius: 8px !important;
+}
+
+/* Dropdown options */
+
+div[role="option"] {
+    background-color: white !important;
+    color: black !important;
+}
+
+/* Hover option */
+
+div[role="option"]:hover {
+    background-color: #dbeafe !important;
+    color: black !important;
+}
+
+/* Selected option */
+
+div[aria-selected="true"] {
+    background-color: #2563eb !important;
+    color: white !important;
+}
+
+/* ============================= */
+/* Sidebar */
+/* ============================= */
+
+section[data-testid="stSidebar"] {
+    background-color: rgba(255,255,255,0.90);
+}
+
+section[data-testid="stSidebar"] * {
+    color: black !important;
+}
+
+/* ============================= */
+/* Metric */
+/* ============================= */
+
+[data-testid="stMetricLabel"] {
+    color: white !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #dad9d1 !important;
+}
+
+/* ============================= */
+/* Expander */
+/* ============================= */
+
+.streamlit-expanderHeader {
+    color: rgb(0, 0, 0) !important;
+}
+
+/* ============================= */
+/* Table */
+/* ============================= */
+
+table,
+th,
+td {
+    color: black !important;
+}
+
+/* ============================= */
+/* Markdown */
+/* ============================= */
+
+.stMarkdown {
+    color: white !important;
+}
+
+/* ============================= */
+/* Button */
+/* ============================= */
+
+.stButton > button {
+
+    background: linear-gradient(90deg,#ece9e6,#e7e3e2);
+
+    color: white !important;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    height: 50px;
+
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+
+    background: linear-gradient(90deg,#ed8d10,#b14423);
+
+    color: white !important;
+
+    transform: scale(1.02);
+}
+
+/* ============================= */
+/* Success / Info / Warning */
+/* ============================= */
+
+.stSuccess,
+.stInfo,
+.stWarning,
+.stError {
+
+    border-radius: 10px;
+
+}
